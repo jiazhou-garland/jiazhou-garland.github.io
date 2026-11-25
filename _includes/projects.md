@@ -19,7 +19,7 @@
     <div class="author"><strong>Jiazhou Zhou</strong>, Hu Zhou, Yucheng Chen, Jinyuan Qu, Ying-Cong Chen, Lei Zhang</div>
     <div class="periodical"><em>Under review, 2026.</em></div>
     <div class="links">
-      <a href="https://arxiv.org/html/2609.35303v1" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Page</a>
+      <a href="https://jiazhou-garland.github.io/PIVOT/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">HOMEPAGE</a>
       <a href="https://arxiv.org/pdf/2609.35303" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
     </div>
     <div class="paper-tags">
