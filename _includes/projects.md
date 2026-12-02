@@ -19,7 +19,7 @@
     <div class="author"><strong>Jiazhou Zhou</strong>, Hu Zhou, Yucheng Chen, Jinyuan Qu, Ying-Cong Chen, Lei Zhang</div>
     <div class="periodical"><em>Under review, 2026.</em></div>
     <div class="links">
-      <a href="https://jiazhou-garland.github.io/PIVOT/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">HOMEPAGE</a>
+      <a href="https://jiazhou-garland.github.io/PIVOT/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Homepage</a>
       <a href="https://arxiv.org/pdf/2609.35303" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
     </div>
     <div class="paper-tags">
@@ -38,13 +38,13 @@
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
     <img src="assets/img/V_Reflection.png" class="teaser img-fluid z-depth-1" alt="V-Reflection">
-    <abbr class="badge">Preprint</abbr>
+    <abbr class="badge">AAAI 2027</abbr>
   </div>
 
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
     <div class="title"><a href="https://idea-research.github.io/V-Reflection/">V-Reflection: Transforming MLLMs from Passive Observers to Active Interrogators</a></div>
     <div class="author"><strong>Jiazhou Zhou</strong>, Yucheng Chen, Haoran Li, Qing Jiang, Hu Zhou, Ying-Cong Chen, Lei Zhang</div>
-    <div class="periodical"><em>Under review, 2026.</em></div>
+    <div class="periodical"><em>The 41st Annual AAAI Conference on Artificial Intelligence, <strong>AAAI</strong> (CCF-A), 2027.</em></div>
     <div class="links">
       <a href="https://idea-research.github.io/V-Reflection/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Homepage</a>
       <a href="https://arxiv.org/html/2604.03307v1" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
@@ -100,7 +100,7 @@
     <div class="periodical"><em>The IEEE/CVF Conference on Computer Vision and Pattern Recognition, <strong>CVPR</strong> (CCF-A), 2024. <span style="color: red;">Highlight (2.8%)</span></em></div>
     <div class="links">
       <a href="https://arxiv.org/pdf/2403.12534.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
-      <a href="https://vlislab22.github.io/ExACT/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Page</a>
+      <a href="https://vlislab22.github.io/ExACT/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Homepage</a>
     </div>
     <div class="paper-tags">
       <span class="paper-tag">Uncertainty</span>
@@ -118,13 +118,13 @@
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
     <img src="assets/img/T-Rex-Omni.png" class="teaser img-fluid z-depth-1" alt="T-Rex-Omni">
-    <abbr class="badge">AAAI 2025</abbr>
+    <abbr class="badge">AAAI 2026</abbr>
   </div>
 
   <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
     <div class="title"><a href="https://ojs.aaai.org/index.php/AAAI/article/view/38371">T-Rex-Omni: Integrating Negative Visual Prompt in Generic Object Detection</a></div>
     <div class="author"><strong>Jiazhou Zhou</strong>, Qing Jiang, Kanghao Chen, Lutao Jiang, Yuanhuiyi Lyu, Ying-Cong Chen, Lei Zhang</div>
-    <div class="periodical"><em>The 40th Annual AAAI Conference on Artificial Intelligence, <strong>AAAI</strong> (CCF-A), 2025.</em></div>
+    <div class="periodical"><em>The 40th Annual AAAI Conference on Artificial Intelligence, <strong>AAAI</strong> (CCF-A), 2026.</em></div>
     <div class="links">
       <a href="https://arxiv.org/html/2511.08997v1" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
       <a href="https://www.trexlabel.com/en/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">T-Rex Series Product Page</a>
@@ -150,7 +150,7 @@
     <div class="author"><strong>Jiazhou Zhou</strong>, Kanghao Chen, Lei Zhang, Lin Wang</div>
     <div class="periodical"><em>The Thirty-Ninth Annual Conference on Neural Information Processing Systems, <strong>NeurIPS</strong> (CCF-A), 2025.</em></div>
     <div class="links">
-      <a href="https://jiazhou-garland.github.io/PASS_Homepage/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Page</a>
+      <a href="https://jiazhou-garland.github.io/PASS_Homepage/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Homepage</a>
       <a href="https://arxiv.org/pdf/2409.16953" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
       <a href="https://github.com/jiazhou-garland/PASS" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Code</a>
     </div>
@@ -178,7 +178,7 @@
     <div class="author">Yuanhuiyi Lyu, Xu Zheng, <strong>Jiazhou Zhou</strong>, Lin Wang</div>
     <div class="periodical"><em>The IEEE/CVF Conference on Computer Vision and Pattern Recognition <strong>(CVPR)</strong> (CCF-A), 2024.</em></div>
     <div class="links">
-      <a href="https://vlislab22.github.io/UniBind/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Page</a>
+      <a href="https://vlislab22.github.io/UniBind/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Homepage</a>
       <a href="https://arxiv.org/pdf/2403.12532.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
       <a href="https://github.com/QC-LY/UniBind" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Code</a>
     </div>
@@ -204,7 +204,7 @@
     <div class="periodical"><em>The Thirty-Eighth Annual Conference on Neural Information Processing Systems, <strong>NeurIPS</strong> (CCF-A), 2024.</em></div>
     <div class="links">
       <a href="https://arxiv.org/pdf/2407.05547" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
-      <a href="https://vlislab22.github.io/LaSe-E2V/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Page</a>
+      <a href="https://vlislab22.github.io/LaSe-E2V/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Homepage</a>
     </div>
     <div class="paper-tags">
       <span class="paper-tag">Event-to-Video</span>
@@ -229,7 +229,7 @@
     <div class="author"><strong>Jiazhou Zhou</strong>, Xu Zheng, Yuanhuiyi Lyu, Lin Wang</div>
     <div class="periodical"><em>European Conference on Computer Vision, <strong>ECCV</strong> (CCF-B), 2024.</em></div>
     <div class="links">
-      <a href="https://vlislab22.github.io/EventBind/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Page</a>
+      <a href="https://vlislab22.github.io/EventBind/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Homepage</a>
       <a href="https://arxiv.org/pdf/2308.03135.pdf" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
       <a href="https://github.com/jiazhou-garland/EventBind" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Code</a>
     </div>
@@ -256,7 +256,7 @@
     <div class="periodical"><em>European Conference on Computer Vision, <strong>ECCV</strong> (CCF-B), 2024.</em></div>
     <div class="links">
       <a href="https://arxiv.org/pdf/2407.11344" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">PDF</a>
-      <a href="https://vlislab22.github.io/MAGIC/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Page</a>
+      <a href="https://vlislab22.github.io/MAGIC/" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;">Homepage</a>
     </div>
     <div class="paper-tags">
       <span class="paper-tag tag-event">Semantic Segmentation</span>
