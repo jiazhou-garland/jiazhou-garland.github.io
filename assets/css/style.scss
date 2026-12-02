@@ -366,6 +366,8 @@ footer {
   margin-left: auto;
   overflow-x: auto;
   scrollbar-width: none;
+  position: relative;
+  z-index: 1;
 }
 
 .topnav-links::-webkit-scrollbar {
@@ -686,17 +688,36 @@ html[data-theme="dark"] body {
 .topnav-social {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 10px;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 3;
+  margin-right: 6px;
 }
 
 .topnav-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
   color: #e0e0e0;
-  font-size: 1.15rem;
+  font-size: 1.45rem;
   line-height: 1;
+  border-radius: 8px;
+  text-decoration: none;
+  pointer-events: auto;
+  transition: color 0.15s ease, background-color 0.15s ease;
 }
 
 .topnav-social a:hover {
   color: #38bdf8;
+  background: rgba(255, 255, 255, 0.08);
+  text-decoration: none;
+}
+
+.topnav-social .ai-google-scholar {
+  font-size: 1.38rem;
 }
 
 .topnav-links a,
