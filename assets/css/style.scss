@@ -720,6 +720,37 @@ html[data-theme="dark"] body {
   font-size: 1.38rem;
 }
 
+.about-social {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0.35rem 0 0.2rem;
+}
+
+.about-social a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  color: var(--vr-text);
+  font-size: 1.45rem;
+  border-radius: 8px;
+  background: rgba(56, 189, 248, 0.08);
+  text-decoration: none;
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.about-social a:hover {
+  color: #38bdf8;
+  background: rgba(56, 189, 248, 0.18);
+  text-decoration: none;
+}
+
+.about-social .ai-google-scholar {
+  font-size: 1.38rem;
+}
+
 .topnav-links a,
 .topnav-links a:hover,
 .topnav-links a.active {

@@ -6,6 +6,8 @@ layout: homepage
 
 Hi! I am Jiazhou Zhou, a third-year PhD student (2024.09–present) at <a href="https://www.hkust-gz.edu.cn/academics/hubs-and-thrust-areas/information-hub/">AI Thrust, Information Hub</a> of <a href="https://www.hkust-gz.edu.cn/">The Hong Kong University of Science and Technology (Guangzhou)</a>. I am fortunate to be advised by <a href="https://www.leizhang.org/">Prof. Lei Zhang</a> and <a href="https://www.yingcong.me/">Prof. Yingcong Chen</a>. I am also a research intern at <a href="https://www.idea.edu.cn/">International Digital Economy Academy (IDEA)</a>.
 
+{% include about-social.md %}
+
 ## Research Interests {#research}
 
 Dedicated to building <strong>Next-Generation Self-Evolving Embodied Cognitive Systems</strong> grounded in physical reality. My research establishes a closed loop of <strong>Physical Interaction — World Modeling — Policy Self-Evolution</strong> to transcend static pre-training paradigms, focusing on three core thrusts:
