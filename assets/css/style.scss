@@ -720,35 +720,29 @@ html[data-theme="dark"] body {
   font-size: 1.38rem;
 }
 
-.about-social {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  margin: 0.35rem 0 0.2rem;
-}
-
-.about-social a {
+.folio-inline-icon {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 2.5rem;
-  height: 2.5rem;
-  color: var(--vr-text);
-  font-size: 1.45rem;
-  border-radius: 8px;
-  background: rgba(56, 189, 248, 0.08);
+  vertical-align: middle;
+  width: 1.65rem;
+  height: 1.65rem;
+  margin: 0 0.05rem;
+  color: var(--vr-blue);
+  font-size: 1.2rem;
+  line-height: 1;
   text-decoration: none;
-  transition: color 0.15s ease, background-color 0.15s ease;
+  transition: color 0.15s ease, transform 0.15s ease;
 }
 
-.about-social a:hover {
+.folio-inline-icon:hover {
   color: #38bdf8;
-  background: rgba(56, 189, 248, 0.18);
   text-decoration: none;
+  transform: translateY(-1px);
 }
 
-.about-social .ai-google-scholar {
-  font-size: 1.38rem;
+.folio-inline-icon .ai-google-scholar {
+  font-size: 1.1rem;
 }
 
 .topnav-links a,

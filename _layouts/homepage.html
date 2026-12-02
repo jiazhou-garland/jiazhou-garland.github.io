@@ -72,7 +72,7 @@
   <div class="wrapper">
     <header class="folio-head">
       <h1>{{ site.title }}</h1>
-      <p class="folio-desc">PhD Student @ <a href="{{ site.subaffiliation_link }}">HKUST(GZ)</a> | Research Intern @ <a href="{{ site.affiliation_link }}">IDEA</a><br>Expected graduation: Oct 2027 · Open to industry and research positions<br>Potential collaboration &amp; contact email: <a href="mailto:jiazhou.garland@gmail.com">jiazhou.garland@gmail.com</a></p>
+      <p class="folio-desc">PhD Student @ <a href="{{ site.subaffiliation_link }}">HKUST(GZ)</a> | Research Intern @ <a href="{{ site.affiliation_link }}">IDEA</a>{% if site.google_scholar %} | <a class="folio-inline-icon" href="{{ site.google_scholar }}" aria-label="Google Scholar" target="_blank" rel="noopener"><i class="ai ai-google-scholar"></i></a>{% endif %}{% if site.github_link %} | <a class="folio-inline-icon" href="{{ site.github_link }}" aria-label="GitHub" target="_blank" rel="noopener"><i class="fab fa-github"></i></a>{% endif %}<br>Expected graduation: Oct 2027 · Open to industry and research positions<br>Potential collaboration &amp; contact email: <a href="mailto:jiazhou.garland@gmail.com">jiazhou.garland@gmail.com</a></p>
     </header>
 
     <section>
