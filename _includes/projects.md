@@ -1,7 +1,7 @@
-<h2 id="publications">Publications <span class="pub-count">(Selected)</span></h2>
+<h2 id="publications">Selected Papers</h2>
 
 <div class="publications">
-<p class="pub-intro">Selected publications (12 papers, 11 published/accepted). Please refer to my <a href="https://scholar.google.com/citations?user=JQnsB8MAAAAJ&hl=en">Google Scholar</a> for a full paper list.</p>
+<p class="pub-intro">Please refer to my <a href="https://scholar.google.com/citations?user=JQnsB8MAAAAJ&hl=en">Google Scholar</a> for a full paper list.</p>
 <ol class="bibliography">
 
 <div class="pub-section-label mod-multimodal"><em>Part I: Multimodal Agents, Agentic RL &amp; On-Policy Distillation</em></div>
