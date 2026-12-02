@@ -46,9 +46,9 @@ blockquote {
 }
 
 .pub-row > .col-sm-3 {
-  flex: 0 0 188px;
-  width: 188px;
-  max-width: 188px;
+  flex: 0 0 248px;
+  width: 248px;
+  max-width: 248px;
   padding-left: 2px !important;
   padding-right: 10px !important;
 }
@@ -395,18 +395,20 @@ html[data-theme="light"] .pub-section-label.mod-event      { color: #111; }
   font-size: 1.02rem;
 }
 
-.publications ol.bibliography li .teaser {
-  width: 148px;
-  max-width: 148px;
+.publications ol.bibliography li .teaser,
+.publications ol.bibliography li .teaser-video {
+  width: 100%;
+  max-width: 248px;
   aspect-ratio: 16 / 10;
   box-shadow: none;
-  border-radius: 4px;
+  border-radius: 6px;
+  object-fit: cover;
 }
 
 .pub-row > .col-sm-3 {
-  flex: 0 0 156px;
-  width: 156px;
-  max-width: 156px;
+  flex: 0 0 248px;
+  width: 248px;
+  max-width: 248px;
 }
 
 html[data-theme="dark"] .publications ol.bibliography li .links a.btn {
@@ -419,7 +421,7 @@ html[data-theme="dark"] .publications ol.bibliography li .links a.btn {
   .pub-row > .col-sm-3 {
     flex: none;
     width: 100%;
-    max-width: 280px;
+    max-width: 320px;
     margin-bottom: 8px;
   }
 }

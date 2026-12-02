@@ -10,7 +10,9 @@
 <div class="pub-row mod-multimodal-row">
 
   <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
-    <img src="assets/img/PIVOT.png" class="teaser img-fluid z-depth-1" alt="PIVOT">
+    <video class="teaser teaser-video img-fluid z-depth-1" autoplay loop muted playsinline preload="metadata" poster="assets/img/PIVOT_poster.png" aria-label="PIVOT showcase video">
+      <source src="assets/videos/PIVOT_showcase_en.mp4" type="video/mp4">
+    </video>
     <abbr class="badge">Preprint</abbr>
   </div>
 
